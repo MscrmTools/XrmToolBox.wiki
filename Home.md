@@ -11,6 +11,7 @@ I need help to create documentation for this project. I'm looking for help in th
 # Using XrmToolBox
 
 * [Software prerequisites](Software-prerequisites)
+* [Unblocking downloaded files](Unblocking-downloaded-files) (Really important! Please read!)
 * Connecting to a Microsoft Dynamics CRM deployment
 * Available plugins for XrmToolBox
 
