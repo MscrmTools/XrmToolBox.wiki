@@ -1,0 +1,20 @@
+# Welcome to the XrmToolBox wiki!
+
+This wiki will help you to use XrmToolBox in the most efficient way! From connecting to a Microsoft Dynamics CRM deployment to developing your own plugin, everything is (or will be) here.
+
+# Hiring
+
+I need help to create documentation for this project. I'm looking for help in the following domains:
+* Each plugin documentation
+* Custom plugin development 
+
+# Using XrmToolBox
+
+* Connecting to a Microsoft Dynamics CRM deployment
+* Available plugins for XrmToolBox
+
+# Development
+
+* Develop your own custom plugin for XrmToolBox
+
+
