@@ -1,0 +1,3 @@
+To use XrmToolBox, you need the following prerequisites:
+* Microsoft .Net Framework 4.5.2 ([download link](http://www.microsoft.com/download/details.aspx?id=42642))
+* Microsoft Windows Identity Foundation 3.5.0.0 ([Windows 8+](http://blogs.technet.com/b/tvishnun1/archive/2012/06/12/windows-identity-foundation-in-windows-8.aspx) or [other versions of Windows](http://support.microsoft.com/kb/974405))
