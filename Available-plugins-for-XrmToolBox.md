@@ -32,9 +32,12 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 
 # From other developers
 
-
-## Jonas Rapp, Cinteros AB
-* FetchXML Builder ([download](http://fxb.codeplex.com))
+## Daryl LaBar
+* CRM Early Bound Generator - Extends and automates the creation of the Early Bound classes.  ([Homepage](https://xrmearlyboundgenerator.codeplex.com/)) ([Download](https://xrmearlyboundgenerator.codeplex.com/downloads/get/1422804))
+* Local to Global Option Set Converter - Automates the task of converting a Local Option Set (an option set that is defined by and specific to a single entity. e.g. a CRM 4.0 Picklist), into a Global Option Set.  ([Homepage](https://xrmoptionsetconverter.codeplex.com/)) ([Download](https://xrmoptionsetconverter.codeplex.com/downloads/get/1422806))
 
 ## Developer 1 
 * Tool 1 ([download](http://www.tobe.defined))
+
+## Jonas Rapp, Cinteros AB
+* FetchXML Builder ([download](http://fxb.codeplex.com))
