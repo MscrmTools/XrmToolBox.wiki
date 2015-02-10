@@ -32,5 +32,9 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 
 # From other developers
 
+
+## Jonas Rapp, Cinteros AB
+* FetchXML Builder ([download](http://fxb.codeplex.com))
+
 ## Developer 1 
 * Tool 1 ([download](http://www.tobe.defined))
