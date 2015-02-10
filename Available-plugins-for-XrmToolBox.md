@@ -41,3 +41,7 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 
 ## Jonas Rapp, Cinteros AB
 * FetchXML Builder ([download](http://fxb.codeplex.com))
+
+## RajYRaman
+* Solution History ([download](https://solutionhistory.codeplex.com/))
+
