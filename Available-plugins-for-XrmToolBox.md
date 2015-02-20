@@ -37,7 +37,7 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 * Local to Global Option Set Converter - Automates the task of converting a Local Option Set (an option set that is defined by and specific to a single entity. e.g. a CRM 4.0 Picklist), into a Global Option Set.  ([Homepage](https://xrmoptionsetconverter.codeplex.com/)) ([Download](https://xrmoptionsetconverter.codeplex.com/downloads/get/1422806))
 
 ## Jonas Rapp, Cinteros AB
-* FetchXML Builder ([download](http://fxb.codeplex.com))
+* FetchXML Builder ([download](http://fxb.xrmtoolbox.com))
 
 ## RajYRaman
 * Solution History ([download](https://solutionhistory.codeplex.com/))
