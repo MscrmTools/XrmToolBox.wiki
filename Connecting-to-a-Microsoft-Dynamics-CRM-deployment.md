@@ -10,7 +10,7 @@ It supports Microsoft Dynamics CRM versions 2011, 2013 and 2015
 
 # Create a connection
 
-![Connection dialog](https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Connectiondialog.png)
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Connectiondialog.png | width = 700px ]]
 
 Fill the connection dialog with appropriate information:
 * Connection name : just a name so you remember what is this connection
