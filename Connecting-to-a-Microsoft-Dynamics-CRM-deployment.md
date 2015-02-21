@@ -34,4 +34,7 @@ Fill the connection dialog with appropriate information:
 
 Click on "Get Orgs." button to retrieve a list of organization you have access to with the above credentials.
 Select the organization you want to connect to
+
+If you need extra timeout for long running process, update the timeout value in the format HH:mm:ss
+
 Click on "OK" 
