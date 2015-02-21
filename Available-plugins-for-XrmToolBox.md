@@ -8,6 +8,7 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 * Audit Center 
 * FetchXml Tester
 * Bulk Form Attribute Manager 
+* FLS Bulk Updater
 * Form Libraries Manager
 * Form Parameter Manager
 * Import/Export NN relationships
