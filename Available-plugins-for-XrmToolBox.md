@@ -40,6 +40,9 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 ## Jonas Rapp, Cinteros AB
 * FetchXML Builder ([homepage](http://fxb.xrmtoolbox.com))
 
+## Alexey Shytikov, Cinteros AB
+* Version Verifier ([download](https://github.com/Cinteros/VersionVerifier/releases))
+
 ## RajYRaman
 * Solution History ([download](https://solutionhistory.codeplex.com/))
 
