@@ -48,3 +48,6 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 
 ## Andy Popkin
 * Bulk Workflow Tool ([download](http://bit.ly/bulkwf2015))
+
+## Marco Amoedo
+* Marketing List Manager ([download](https://github.com/amoedo/MarketingListManager/releases/latest))
