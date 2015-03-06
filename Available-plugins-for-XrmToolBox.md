@@ -33,7 +33,7 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 
 # From other developers
 
-## Alexey Shytikov, Cinteros AB
+## Alexey Shytikov, [Cinteros AB](http://cinteros.se)
 * Version Verifier ([download](https://github.com/Cinteros/VersionVerifier/releases))
 
 ## Andy Popkin
@@ -43,12 +43,16 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 * CRM Early Bound Generator - Extends and automates the creation of the Early Bound classes.  ([Homepage](https://xrmearlyboundgenerator.codeplex.com/)) ([Download](https://xrmearlyboundgenerator.codeplex.com/downloads/get/1422804))
 * Local to Global Option Set Converter - Automates the task of converting a Local Option Set (an option set that is defined by and specific to a single entity. e.g. a CRM 4.0 Picklist), into a Global Option Set.  ([Homepage](https://xrmoptionsetconverter.codeplex.com/)) ([Download](https://xrmoptionsetconverter.codeplex.com/downloads/get/1422806))
 
-## Jonas Rapp, Cinteros AB
-* FetchXML Builder ([homepage](http://fxb.xrmtoolbox.com))
+## Jonas Rapp, [Cinteros AB](http://cinteros.se)
+* FetchXML Builder ([Homepage](http://fxb.xrmtoolbox.com))
+ * Create advanced FetchXML queries
+ * Outer joins, not-in, attributes from multi-level linked entities
+ * Aggregate queries, joins on arbitrary fields
+ * Display results in grid, as XML or JSON
+ * Update queries of existing views in CRM
 
 ## Marco Amoedo
 * Marketing List Manager ([download](https://github.com/amoedo/MarketingListManager/releases/latest))
 
 ## RajYRaman
 * Solution History ([download](https://solutionhistory.codeplex.com/))
-
