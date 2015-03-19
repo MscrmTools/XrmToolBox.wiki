@@ -56,3 +56,6 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 
 ## RajYRaman
 * Solution History ([download](https://solutionhistory.codeplex.com/))
+
+## Thomas Canaple
+* Solutions Comparer ([download](https://xrmsolutionscomparer.codeplex.com/))
