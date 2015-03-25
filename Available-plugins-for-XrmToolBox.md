@@ -59,3 +59,4 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 
 ## Thomas Canaple
 * Solutions Comparer ([download](https://xrmsolutionscomparer.codeplex.com/))
+* Dependencies Sorter ([download](https://xrmdependenciessorter.codeplex.com/))
