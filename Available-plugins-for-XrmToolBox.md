@@ -34,7 +34,7 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 # From other developers
 
 ## Alexey Shytikov, [Cinteros AB](http://cinteros.se)
-* Version Verifier ([download](https://github.com/Cinteros/VersionVerifier/releases))
+* Version Verifier ([download](https://github.com/Cinteros/XrmToolBox.Plugins/releases))
 
 ## Andy Popkin
 * Bulk Workflow Tool ([download](http://bit.ly/bulkwf2015))
