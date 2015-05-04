@@ -54,6 +54,9 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 ## Marco Amoedo
 * Marketing List Manager ([download](https://github.com/amoedo/MarketingListManager/releases/latest))
 
+## Marius Solend [Acando](http://www.acando.no)
+* Plugin Retriever ([download](https://github.com/mariusso/XrmToolboxPlugins/releases/latest))
+
 ## RajYRaman
 * Solution History ([download](https://solutionhistory.codeplex.com/))
 
