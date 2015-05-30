@@ -57,8 +57,9 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 ## Marius Solend [Acando](http://www.acando.no)
 * Plugin Retriever ([download](https://github.com/mariusso/XrmToolboxPlugins/releases/latest))
 
-## RajYRaman
+## [RajYRaman](http://www.dreamingincrm.com)
 * Solution History ([download](https://solutionhistory.codeplex.com/))
+* Export to Excel ([download](https://github.com/rajyraman/mscrmexporttoexcel/releases/latest))
 
 ## Thomas Canaple
 * Solutions Comparer ([download](https://xrmsolutionscomparer.codeplex.com/))
