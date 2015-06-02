@@ -19,7 +19,7 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 * Role Updater
 * Script Finder
 * SiteMap Editor
-* Solution Components Mover
+* [Solution Components Mover](Solution-Components-Mover)
 * Solution Import
 * Solution Transfer Tool
 * Sync Filter Manager
