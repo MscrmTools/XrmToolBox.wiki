@@ -2,7 +2,7 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 
 # Included with XrmToolBox
 
-* Access Checker
+* [Access Checker](Access-Checker)
 * Assembly Recovery Tool
 * Attribute Bulk Updater
 * Audit Center 
