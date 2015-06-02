@@ -1,30 +1,25 @@
+This tool was originaly created for Microsoft Dynamics CRM 4.0. With this version of CRM, it was really complicated to deal with security issues, error message specifying only unique identifier of missing privilege. So it was complicated to find this missing privilege. Microsoft Dynamics CRM 2011 and above give the name of missing privilege so it is easier to fix.
 
-A non-administrator user in the CRM can be disturb by security error message. It's always an error like "Privilege missing [...]" (Read / modify / create / delete / add / add to) when an user is trying to work on a particular reccord of the CRM. 
+But it can be useful to test which access level a user has against a specific record to ensure the security policy is correctly configured.
 
-
-To check if your user has enough privilege, open the Access Checker Tool : 
+To check what privileges a user has against a record, open the tool 
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/AccessChecker_1.png]]
 
-You have to "Retrieve entities",  in the picklist, you see on your Entity custom or standard : 
+Click on "Retrieve entities" button to fill the list of entities, then in the picklist, select the entity you want to test
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/AccessChecker_2.png]]
 
-Then, click on "Search", a new window is opened with a default view : 
+Then, click on "Search" button to open a search dialog
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/AccessChecker_3.png]]
 
+Select the reccord that will help you to check your security configuration
 
-Select the reccord you need to check. 
-
-
-Finally, select the user who is blocked by security problem : 
-
+Finally, select the user to test
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/AccessChecker_4.png]]
 
-
-Click on "Retrieve Ritghts".  
-
+Click on "Retrieve Rights". The tool displays all privileges with their unique identifier and a color that indicates if the user has the privilege (green) or not (red). Grey color indicates this privilege does not exist for the selected entity
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/AccessChecker_5.png]]
