@@ -27,7 +27,7 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 * Easy Translator
 * User Roles Manager
 * User Settings Utility
-* View Layout Replicator
+* [View Layout Replicator](View-Layout-Replicator)
 * View Transfer Tool
 * Web Resources Manager
 
