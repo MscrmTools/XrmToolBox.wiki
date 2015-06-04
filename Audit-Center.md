@@ -11,17 +11,21 @@ Click on button "Load data" to retrieve current audit status, entities and attri
 
 To add one or more entities for audit, click on button "Add entity" in the left panel. This will open a selection dialog with entities disabled for audit. Select entities to add and click on button "OK".
 
-[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/AuditCenter_2.png | width = 400px | align = center]]
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/AuditCenter_2.png | width = 300px | align = center]]
 
 Once you have added new entities, attributes enabled for audit are added to the list of attributes enabled for audit on the right panel and grouped by entity.
 
 To remove entities from audit, select entities in the left panel and click on button "Remove selected entities"
 
+Click on button "Apply changes" to apply this configuration to entities
+
 ## Add or remove attributes for audit ##
 
 To add one or more attributes for audit, click on button "Add attribute" in the right panel. This will open a selection dialog with attributes disabled for audit. Select attributes to add and click on button "OK".
 
-[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/AuditCenter_3.png | width = 400px | align = center]]
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/AuditCenter_3.png | width = 300px | align = center]]
+
+Click on button "Apply changes" to apply this configuration to attributes
 
 ## Activate or deactivate global audit status ##
 
