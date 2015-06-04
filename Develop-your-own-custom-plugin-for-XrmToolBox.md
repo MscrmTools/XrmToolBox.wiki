@@ -13,7 +13,7 @@ Add the following references to the project:
 
 * Microsoft.Crm.Sdk.Proxy
 * Microsoft.Xrm.Sdk
-* System.Drawning
+* System.Drawing
 * System.Runtime.Serialization
 * System.ServiceModel
 * System.Windows.Forms
