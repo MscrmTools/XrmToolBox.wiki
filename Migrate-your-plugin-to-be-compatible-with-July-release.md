@@ -3,11 +3,11 @@ With July release of XrmToolBox, the way plugins are loaded changed to use MEF (
 If you developed plugins for previous versions of XrmToolBox, they won't work with July release. To update your plugins, follow this procedure:
 
 Add references to the following assemblies:
-- System.ComponentModel.Composition : This is the MEF part
-- XrmToolBox.Extensibility : This is a new assembly that gather all code that allows plugin development. This assembly is shipped with each new XrmToolBox release (from July 2015). Before this release is available, please download latest source code from XrmToolBox DEV branch to compile your own XrmToolBox.Extensibility assembly
+- `System.ComponentModel.Composition`: This is the MEF part
+- `XrmToolBox.Extensibility` : This is a new assembly that gather all code that allows plugin development. This assembly is shipped with each new XrmToolBox release (from July 2015). Before this release is available, please download latest source code from XrmToolBox DEV branch to compile your own XrmToolBox.Extensibility assembly
 
 Remove reference to the following assembly:
-- XrmToolBox : There shouldn't be any need to reference this assembly anymore since all extensibility logic is contained in XrmToolBox.Extensibility assembly
+- `XrmToolBox` : There shouldn't be any need to reference this assembly anymore since all extensibility logic is contained in XrmToolBox.Extensibility assembly
 
 Add the following Export attribute declaration to your plugin class:
 
@@ -42,5 +42,5 @@ You should be done!
 
 ## Additional considerations
 
-AssemblyInfo.cs file in your project was used before to reference plugin name, plugin description, company and version. Plugin name and plugin description are not used anymore so you can put here whatever your want. Company et Version are still used.
+`AssemblyInfo.cs` file in your project was used before to reference plugin name, plugin description, company and version. Plugin name and plugin description are not used anymore so you can put here whatever your want. Company et Version are still used.
 
