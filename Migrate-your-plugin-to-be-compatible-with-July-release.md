@@ -1,4 +1,4 @@
-With July release of XrmToolBox, the way plugins are loaded changed to use MEF (Microsoft Extensibility Framework). This ensure that loading mechanism are handled autoamtically without any custom code.
+With July release of XrmToolBox, the way plugins are loaded changed to use MEF (Microsoft Extensibility Framework). This ensure that loading mechanism are handled automatically without any custom code.
 
 If you developed plugins for previous versions of XrmToolBox, they won't work with July release. To update your plugins, follow this procedure:
 
