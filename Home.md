@@ -18,4 +18,5 @@ I need help to create documentation for this project. I'm looking for help in th
 # Development
 
 * [Develop your own custom plugin for XrmToolBox!](Develop-your-own-custom-plugin-for-XrmToolBox)
+* [Migrate your plugin to be compatible with July release](Migrate-your-plugin-to-be-compatible-with-July-release)
 
