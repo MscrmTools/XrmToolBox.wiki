@@ -29,7 +29,7 @@ Remove assembly attributes that described your plugin before:
 	[assembly: BackgroundColor("")]
 	[assembly: PrimaryFontColor("")]
 	[assembly: SecondaryFontColor("Gray")]
-	[assembly: SmallImageBase64("null)]
+	[assembly: SmallImageBase64(null)]
 	[assembly: BigImageBase64(null)]
 	public partial class SampleTool : PluginBase
     {
