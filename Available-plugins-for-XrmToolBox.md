@@ -11,7 +11,7 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 * FLS Bulk Updater
 * Form Libraries Manager
 * Form Parameter Manager
-* Import/Export NN relationships
+* [Import/Export NN relationships](Import-Export-NN-relationships)
 * Iconator
 * Metadata Browser
 * Metadata Document Generator
