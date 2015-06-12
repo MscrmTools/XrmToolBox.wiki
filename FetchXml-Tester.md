@@ -1,0 +1,3 @@
+This tool simply allows to execute a FetchXml request and see the result in Xml. Nothing much more...
+
+For advanced FetchXml management, check [FetchXmlBuilder for XrmToolBox](http://fxb.xrmtoolbox.com/)
