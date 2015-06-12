@@ -1,4 +1,4 @@
-This tool helps to import and export NN relationships to/from Microsoft Dynamics CRM. Indeed, these relationships cannot be imported with standard import tool. It was originally created during a project I participated to at Javista. This is wahy it is branded as a Javista tool. It has been inspired by a similar tool in Silverlight developed by Adrii Butenko.
+This tool helps to import and export NN relationships to/from Microsoft Dynamics CRM. Indeed, these relationships cannot be imported with standard import tool. It was originally created during a project I participated to at Javista. This is why it is branded as a Javista tool. It has been inspired by a similar tool in Silverlight developed by Adrii Butenko.
 
 # Select a relationship and configure mapping
 
