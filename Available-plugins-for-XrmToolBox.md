@@ -6,7 +6,7 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 * [Assembly Recovery Tool](Assembly-Recovery-Tool)
 * [Attribute Bulk Updater](Attribute-Bulk-Updater)
 * [Audit Center](Audit-Center)
-* FetchXml Tester
+* [FetchXml Tester](FetchXml-Tester)
 * Bulk Form Attribute Manager 
 * FLS Bulk Updater
 * Form Libraries Manager
