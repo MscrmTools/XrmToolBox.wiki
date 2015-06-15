@@ -22,14 +22,14 @@ Before:
 
 	public partial class ScriptsFinder : PluginBase
 	{
-		// Your codee
+		// Your code
 	}
 
 After:
 
 	public partial class ScriptsFinder : PluginControlBase
 	{
-		// Your codee
+		// Your code
 	}
 
 
