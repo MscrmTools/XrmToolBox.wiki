@@ -68,7 +68,7 @@ A new class that inherits from a new base class (named `PluginBase`, which imple
 	    }
 	}
 
-So, for each plugin you develop, you should have two class : One that describe the plugin (which inherits form `PluginBase`) and one that is the `UserControl` to display your plugin (which inherits from `PluginControlBase`)
+So, for each plugin you develop, you should have two classes : One that describe the plugin (which inherits form `PluginBase`) and one that is the `UserControl` to display your plugin (which inherits from `PluginControlBase`)
 
 # Add plugin metadata 
 
