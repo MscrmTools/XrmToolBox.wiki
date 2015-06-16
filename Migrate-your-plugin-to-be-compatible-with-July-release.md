@@ -93,7 +93,7 @@ The plugin class must be decorated with `Export` attribute to ensure discoverabi
 
 Add the following Export attribute declaration to your plugin class:
 
-	 [Export(typeof(IXrmToolBoxPluginControl)),
+	 [Export(typeof(IXrmToolBoxPlugin)),
 	    ExportMetadata("Name", "The name of your tool"),
 	    ExportMetadata("Description", "The description of your tool"),
 	    ExportMetadata("SmallImageBase64", null), // null for "no logo" image or base64 image content 
