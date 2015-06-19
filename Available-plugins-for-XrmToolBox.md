@@ -2,6 +2,8 @@ XrmToolBox is shipped with a lot of plugins and other exist from different devel
 
 # Included with XrmToolBox
 
+All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
+
 * [Access Checker](Access-Checker)
 * [Assembly Recovery Tool](Assembly-Recovery-Tool)
 * [Attribute Bulk Updater](Attribute-Bulk-Updater)
