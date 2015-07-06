@@ -47,7 +47,7 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
  * Local to Global Option Set Converter - Automates the task of converting a Local Option Set (an option set that is defined by and specific to a single entity. e.g. a CRM 4.0 Picklist), into a Global Option Set.  ([Homepage](https://xrmoptionsetconverter.codeplex.com/)) ([Download](https://xrmoptionsetconverter.codeplex.com/downloads/get/1422806))
 
 ## Jonas Rapp, [Cinteros AB](http://cinteros.se)
-* FetchXML Builder ([Homepage](http://fxb.xrmtoolbox.com))
+* FetchXML Builder ([Homepage](http://fxb.xrmtoolbox.com)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
  * Create advanced FetchXML queries
  * Outer joins, not-in, attributes from multi-level linked entities
  * Aggregate queries, joins on arbitrary fields
