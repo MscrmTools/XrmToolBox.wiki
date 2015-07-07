@@ -36,7 +36,7 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 # From other developers
 
 ## Alexey Shytikov, [Cinteros AB](http://cinteros.se)
-* Cinteros/XrmToolBox.Plugins ([download](https://github.com/Cinteros/XrmToolBox.Plugins/releases)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
+* Cinteros.XrmToolBox.Plugins ([download](https://github.com/Cinteros/XrmToolBox.Plugins/releases)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
  * Auto Deploy Tool - Tool to automatically upload plugin assemblies if they are changed during build process
  * Version Verification Tool - Tool to compare solution components versions over multiple environments
 
