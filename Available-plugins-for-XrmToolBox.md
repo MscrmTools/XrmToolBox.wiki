@@ -63,7 +63,7 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 ## Marius Solend [Acando](http://www.acando.no)
 * Plugin Retriever ([download](https://github.com/mariusso/XrmToolboxPlugins/releases/latest))
 
-## [RajYRaman](http://www.dreamingincrm.com)
+## [RajYRaman](http://www.dreamingincrm.com)[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
 * Solution History ([download](https://solutionhistory.codeplex.com/))
 * Export to Excel ([download](https://github.com/rajyraman/mscrmexporttoexcel/releases/latest))
 
