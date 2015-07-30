@@ -11,7 +11,7 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 * [Chart Manager](Chart-Manager-(To-be-release-soon)) (Available soon)
 * [FetchXml Tester](FetchXml-Tester)
 * Bulk Form Attribute Manager 
-* FLS Bulk Updater
+* [FLS Bulk Updater](FLS-Bulk-Updater)
 * Form Libraries Manager
 * Form Parameter Manager
 * [Import/Export NN relationships](Import-Export-NN-relationships)
