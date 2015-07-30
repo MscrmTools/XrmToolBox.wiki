@@ -23,4 +23,4 @@ This tool allows to register one or multiple Scripts libraries to one or multipl
   
   ## Remove checked scripts
   
-  This action removes selected Scripts libraries from selected forms, and also unregister all events related to these libraries in selected forms
+  This action removes selected Scripts libraries from selected forms, and also unregisters all events related to these libraries in selected forms
