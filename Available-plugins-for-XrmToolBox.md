@@ -8,7 +8,7 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 * [Assembly Recovery Tool](Assembly-Recovery-Tool)
 * [Attribute Bulk Updater](Attribute-Bulk-Updater)
 * [Audit Center](Audit-Center)
-* [Chart Manager](Chart-Manager-(To-be-release-soon)) (Available soon)
+* [Chart Manager](Chart-Manager)
 * [FetchXml Tester](FetchXml-Tester)
 * Bulk Form Attribute Manager 
 * [FLS Bulk Updater](FLS-Bulk-Updater)
