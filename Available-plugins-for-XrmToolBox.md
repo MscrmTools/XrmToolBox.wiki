@@ -71,5 +71,5 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 * Solutions Comparer ([download](https://xrmsolutionscomparer.codeplex.com/))
 * Dependencies Sorter ([download](https://xrmdependenciessorter.codeplex.com/))
 
-## Trou Macacq [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
-* Plugin Registration ([download](https://github.com/macacq/PluginRegistration/releases/)) 
+## Trou Macacq 
+* Plugin Registration ([download](https://github.com/macacq/PluginRegistration/releases/)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
