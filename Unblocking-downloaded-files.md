@@ -5,3 +5,7 @@ When you download XrmToolBox application from Internet, Windows will block it so
 Then you can extract and use XrmToolBox.
 
 The same procedure shall be performed for any third party plugins downloaded as zip files.
+
+Another solution is to execute the following powershell command
+
+    gci <your XrmToolBox folder> | Unblock-File
