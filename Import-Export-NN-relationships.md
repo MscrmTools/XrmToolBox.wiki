@@ -12,18 +12,18 @@ You know have to determine what attribute you want to use to map with existing r
 
 # Import relationships
 
-To import NN relationships, prepare a csv (separator : semicolon) file without header.
-Each line contains two data separated by a semicolon : First entity data and Second Entity data
+To import NN relationships, prepare a csv (separator : coma) file without header.
+Each line contains two data separated by a coma: First entity data and Second Entity data
 
 Example:
 
-test@yopmail.com;Groupe 1  
+test@yopmail.com,Groupe 1  
 
-test@yopmail.com;Groupe 12  
+test@yopmail.com,Groupe 12  
 
-test@yopmail.com;Groupe 01  
+test@yopmail.com,Groupe 01  
 
-test@yopmail.com;Groupe 02
+test@yopmail.com,Groupe 02
 
 Browse this file using button "Browse" in section "Import file"
 Click on button "Import NN relationships"
