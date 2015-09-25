@@ -66,6 +66,7 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 ## [RajYRaman](http://www.dreamingincrm.com)
 * Solution History ([download](https://solutionhistory.codeplex.com/)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
 * Export to Excel ([download](https://github.com/rajyraman/mscrmexporttoexcel/releases/latest)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
+* Entity Image Updater ([download](https://github.com/rajyraman/Ryr.XrmToolBox.EntityImageUpdater/releases/latest)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
 
 ## Thomas Canaple
 * Solutions Comparer ([download](https://xrmsolutionscomparer.codeplex.com/))
