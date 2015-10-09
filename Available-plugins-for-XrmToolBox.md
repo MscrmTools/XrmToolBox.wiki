@@ -46,7 +46,8 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 
 ## Daryl LaBar
 * All tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
- * CRM Early Bound Generator - Extends and automates the creation of the Early Bound classes.  ([Homepage](https://xrmearlyboundgenerator.codeplex.com/)) ([Download](https://xrmearlyboundgenerator.codeplex.com/downloads/get/1468099))
+ * CRM Early Bound Generator - Extends and automates the creation of the Early Bound classes.  ([Homepage](https://github.com/daryllabar/DLaB.Xrm.XrmToolBoxTools)) ([Download](https://github.com/daryllabar/DLaB.Xrm.XrmToolBoxTools/releases))
+ * Attribute Manager - Allows the ability to rename fields, and change their types.  ([Homepage](https://github.com/daryllabar/DLaB.Xrm.XrmToolBoxTools)) ([Download](https://github.com/daryllabar/DLaB.Xrm.XrmToolBoxTools/releases))
  * Local to Global Option Set Converter - Automates the task of converting a Local Option Set (an option set that is defined by and specific to a single entity. e.g. a CRM 4.0 Picklist), into a Global Option Set.  ([Homepage](https://xrmoptionsetconverter.codeplex.com/)) ([Download](https://xrmoptionsetconverter.codeplex.com/downloads/get/1422806))
 
 ## Jonas Rapp, [Cinteros AB](http://cinteros.se)
