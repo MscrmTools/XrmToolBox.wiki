@@ -14,7 +14,7 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 * [FLS Bulk Updater](FLS-Bulk-Updater)
 * [Form Libraries Manager](Form-Librairies-Manager)
 * Form Parameter Manager
-* [Import/Export NN relationships](Import-Export-NN-relationships)
+* [Manage NN relationships](Manage-NN-relationships)
 * Iconator
 * Metadata Browser
 * Metadata Document Generator
