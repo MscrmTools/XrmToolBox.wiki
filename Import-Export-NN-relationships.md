@@ -1,4 +1,4 @@
-This tool helps to import and export NN relationships to/from Microsoft Dynamics CRM. Indeed, these relationships cannot be imported with standard import tool. It was originally created during a project I participated to at Javista. This is why it is branded as a Javista tool. It has been inspired by a similar tool in Silverlight developed by Adrii Butenko.
+This tool helps to import, delete and export NN relationships to/from Microsoft Dynamics CRM. Indeed, these relationships cannot be imported with standard import tool. It was originally created during a project I participated to at Javista. This is why it is branded as a Javista tool. It has been inspired by a similar tool in Silverlight developed by Adrii Butenko.
 
 # Select a relationship and configure mapping
 
@@ -26,9 +26,16 @@ test@yopmail.com,Groupe 01
 test@yopmail.com,Groupe 02
 
 Browse this file using button "Browse" in section "Import file"
-Click on button "Import NN relationships"
+Click on button "Import"
 For each line, a log is created to show the result of the import
+
+# Delete relationships
+Prepare the same file than if you wanted to import relationships
+
+Browse this file using button "Browse" in section "Import file"
+Click on button "Delete"
+For each line, a log is created to show the result of the deletion
 
 # Export relationships
 
-Once NN relationship is selected and mapping attributes are defined, click on button "Export NN relationships" and specify the destination of the file.
+Once NN relationship is selected and mapping attributes are defined, click on button "Export" and specify the destination of the file.
