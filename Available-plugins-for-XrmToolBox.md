@@ -58,6 +58,9 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
  * Display results in grid, as XML or JSON
  * Update queries of existing views in CRM
 
+## [Lucas Alexander](http://www.alexanderdevelopment.net)
+* Access Team Template Mover - tool for copying access team templates with GUIDs between Dynamics CRM organizations ([download](https://github.com/lucasalexander/Crm-Sample-Code/releases/tag/AlexanderDevelopment.AccessTeamTemplateMover-v1.0)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
+
 ## Marco Amoedo
 * Marketing List Manager ([download](https://github.com/amoedo/MarketingListManager/releases/latest))
 
