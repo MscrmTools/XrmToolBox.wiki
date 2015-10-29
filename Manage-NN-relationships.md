@@ -6,7 +6,7 @@ Once the tool opened, click on button "Load Metadata", the "First entity" dropdo
 Select the first entity in the NN relationship you want to select. It automatically fills the dropdownlist "Relationship" with available NN relationship for the selected entity
 Select the relationship you want to work with. It automatically fills the "Second Entity" dropdownlist
 
-You know have to determine what attribute you want to use to map with existing records. By default, Import or Export file contains unique identifiers of records but it can be difficult to work with unique identifiers. The tool allows to select a specific attribute to match existing records. Of course, the selected attributes should contain unique value in the whole entity records list.
+You now have to determine what attribute you want to use to map with existing records. By default, Import or Export file contains unique identifiers of records but it can be difficult to work with unique identifiers. The tool allows to select a specific attribute to match existing records. Of course, the selected attributes should contain unique value in the whole entity records list.
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/ImportExportNN_1.png]]
 
