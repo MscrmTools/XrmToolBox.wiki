@@ -1,3 +1,202 @@
+**Work In Progress**
+
+In this page:
+* [Develop your plugin for XrmToolBox v1.2015.7.6 and above](Develop-your-own-custom-plugin-for-XrmToolBox#Develop-your-plugin-for-XrmToolBox-v1201576-and-above)
+* [Develop your plugin for XrmToolBox before v1.2015.7.6](Develop-your-own-custom-plugin-for-XrmToolBox#Develop-your-plugin-for-XrmToolBox-before-v1201576)
+* [Common logic](Develop-your-own-custom-plugin-for-XrmToolBox#Common-logic)
+
+# Develop your plugin for XrmToolBox v1.2015.7.6 and above
+
+## Create a Project
+First, create a new Visual Studio project of type library
+
+## Add References
+Add at least the following references to the project:
+
+* McTools.Xrm.Connection
+* Microsoft.Crm.Sdk.Proxy
+* Microsoft.Xrm.Sdk
+* System.ComponentModel.Composition
+* System.Runtime.Serialization
+* System.ServiceModel
+* System.Windows.Forms
+* XrmToolBox (this tool executable)
+* XrmToolBox.Extensibility
+
+## Update Project Properties
+Some of the project properties are used to display your tool in the tools list. Company and Assembly version are used.
+
+## Project content
+
+You can add one or multiple XrmToolBox plugins in one assembly. One plugin is made of two classes:
+* A "plugin" class that describes the plugin
+* A "plugin control" class that represents the user interface of the plugin
+
+### The plugin class
+
+The plugin class is a public class that implements interface IXrmToolBoxPlugin. With XrmToolBox.Extensibility namespace, you can use a base class PluginBase that implements this interface and avoid you to implements all of its methods.
+
+The class has to be decorated with the attribute Export with the type IXrmToolBoxPlugin.
+All ExportMetadata arguments have to be filled with values described below:
+* BackgroundColor : The color used as background for the plugin in the XrmToolBox plugins list
+* PrimaryFonctColor : The color used for the text displayed in the XrmToolBox plugins list
+* SecondaryFontColor : The color used for the author of the plugins in the XrmToolBox plugins list (only used when displaying small plugins list)
+* SmallImageBase64 : A base64 encoded 32px/32px image used as the plugin logo in the XrmToolBox small plugins list
+* BigImageBase64 : A base64 encoded 80px/80px image used as the plugin logo in the XrmToolBox big plugins list
+* Name : The name of the plugin as displayed in XrmToolBox plugins list
+* Description : The description of the plugin as displayed in XrmToolBox plugins list
+
+The only method to implement here is the method GetControl that returns a IXrmToolBoxPluginControl which is the UserControl to display the plugin user interface in the main application.
+
+
+```C#
+using System.ComponentModel.Composition;
+using XrmToolBox.Extensibility;
+using XrmToolBox.Extensibility.Interfaces;
+
+namespace MyFirstPlugin
+{
+    [Export(typeof(IXrmToolBoxPlugin)),
+    ExportMetadata("BackgroundColor", "MediumBlue"),
+    ExportMetadata("PrimaryFontColor", "White"),
+    ExportMetadata("SecondaryFontColor", "LightGray"),
+    ExportMetadata("SmallImageBase64", "a base64 encoded image"),
+    ExportMetadata("BigImageBase64", "a base64 encoded image"),
+    ExportMetadata("Name", "My First Plugin name"),
+    ExportMetadata("Description", "My First Plugin description")]
+    public class Plugin : PluginBase
+    {
+        public override IXrmToolBoxPluginControl GetControl()
+        {
+            return new PluginControl();
+        }
+    }
+}
+```
+
+### The plugin control class
+
+The plugin control is a class that inherits from UserControl class and implements interface IXrmToolBoxPluginControl. With XrmToolBox.Extensibility namespace, you can use a base class PluginControlBase that implements this interface and avoid you to implements all of its methods.
+
+```C#
+using System;
+using System.Windows.Forms;
+using XrmToolBox.Extensibility;
+using XrmToolBox.Extensibility.Interfaces;
+
+namespace MyFirstPlugin
+{
+    public partial class PluginControl : PluginControlBase
+    {
+		// Your code here
+	}
+}
+```
+
+## Final Complete class
+
+```C#
+
+namespace MsCrmTools.SampleTool
+{
+    public partial class SampleTool : PluginControlBase
+    {
+        #region Base tool implementation
+
+        public SampleTool()
+        {
+            InitializeComponent();
+        }
+        
+        public void ProcessWhoAmI()
+        {
+            WorkAsync(new WorkAsyncInfo
+            {
+                Message = "Retrieving your user id...",
+                Work = (w, e) =>
+                {
+                    while (e.Cancel == false)
+                    {
+                        if (w.CancellationPending)
+                        {
+                            e.Cancel = true;
+                        }
+                        var request = new WhoAmIRequest();
+                        var response = (WhoAmIResponse)Service.Execute(request);
+
+                        e.Result = response.UserId;
+                    }
+                },
+                ProgressChanged = e =>
+                {
+                    // If progress has to be notified to user, use the following method:
+                    SetWorkingMessage("Message to display");
+                },
+                PostWorkCallBack = e =>
+                {
+                    if (!e.Cancelled)
+                    {
+                        MessageBox.Show(string.Format("You are {0}", (Guid)e.Result));
+                    }
+                },
+                AsyncArgument = null,
+                IsCancelable = true,
+                MessageWidth = 340,
+                MessageHeight = 150
+            });
+        }
+
+        private void BtnCloseClick(object sender, EventArgs e)
+        {
+            CloseTool();
+        }
+
+        private void BtnWhoAmIClick(object sender, EventArgs e)
+        {
+            ExecuteMethod(ProcessWhoAmI);
+        }
+
+        #endregion Base tool implementation
+
+        private void btnCancel_Click(object sender, EventArgs e)
+        {
+            CancelWorker();
+
+            MessageBox.Show("Cancelled");
+        }
+    }
+}
+
+```
+
+## Add extra features
+
+**IGithubPlugin interface**
+
+Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to the `Ìssues` page of the specified Github repository
+
+**ICodePlexPlugin interface**
+
+Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to the `Ìssues`, `Discussions` and `rating` page of the specified CodePlex project
+
+**IPayPalPlugin interface**
+
+Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to PayPal donation page (USD, GBP, EUR)
+
+**IHelpPlugin interface**
+
+Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to a web help page 
+
+**IStatusBarMessager interface**
+
+Implements this interface to allow your plugin to send process progress information to XrmToolBox main application. This information can be displayed as text, progress bar or both in the XrmToolBox status bar
+
+
+## Use your tool
+Finally, compile the project and move the resulting assembly into the folder `Plugins` in the XrmToolBox folder
+
+# Develop your plugin for XrmToolBox before v1.2015.7.6
+
 ## Create a Project
 First, create a new Visual Studio project of type library:
 
@@ -74,6 +273,67 @@ namespace XrmToolBox
 ```
 ## Implement the Interface on the User Control
 You may choose to “roll your own”, but the simplest way to get started is to use the [XrmToolBox.PluginBase](https://github.com/MscrmTools/XrmToolBox/blob/master/XrmToolBox/PluginBase.cs). It fully implements the interface, and allows you to focus completely on your plug-in logic.
+
+## Optional – Add a Logo
+By default the [PluginBase](https://github.com/MscrmTools/XrmToolBox/blob/master/XrmToolBox/PluginBase.cs) will return null for the plug-in logo, which results in no logo being displayed.  To add your own logo, first add an image to your project resources:
+
+Project Properties –> Resources –> Add Resource –> Add Existing File, and select the image you’d like to use. The image must be square, with 80 pixels on each side.
+
+Then override the PluginLogo Property to return your image:
+
+```C#
+/// <summary>
+/// Gets the logo to display in the tools list
+/// </summary>
+public override Image PluginLogo
+{
+     get { return Resources.MyLogo; }
+}
+```
+
+## Final Complete Class
+The final code for our sample tool is the following:
+
+```C#
+public partial class SampleTool : XrmToolBox.PluginBase
+{
+    private void ProcessWhoAmI()
+    {
+        WorkAsync("Retrieving your user id...",
+            (e) => // Work To Do Asynchronously
+            {
+                var request = new WhoAmIRequest();
+                var response = (WhoAmIResponse)Service.Execute(request);
+
+                e.Result = response.UserId;
+            },
+            e =>  // Cleanup when work has completed
+            {
+                MessageBox.Show(string.Format("You are {0}", (Guid)e.Result));
+            }
+        );
+    }
+
+    #region Events
+
+    private void BtnWhoAmI_Click(object sender, EventArgs e)
+    {
+        ExecuteMethod(ProcessWhoAmI);
+    }
+
+    private void BtnClose_Click(object sender, EventArgs e)
+    {
+        base.CloseTool();
+    }
+
+    #endregion Events
+}
+```
+
+## Use your tool
+Finally, compile the project and move the resulting assembly into the same folder as the XrmToolBox executable
+
+# Common logic
 
 ## Plug-in Entry and Exit Methods
 
@@ -158,62 +418,3 @@ WorkAsync("Retrieving your user id...",
  ```
 
 It is very important to note that any time you access the `Service` property, your call hierarchy should always go through the `ExecuteMethod`, and `WorkAsync` method!
-
-## Optional – Add a Logo
-By default the [PluginBase](https://github.com/MscrmTools/XrmToolBox/blob/master/XrmToolBox/PluginBase.cs) will return null for the plug-in logo, which results in no logo being displayed.  To add your own logo, first add an image to your project resources:
-
-Project Properties –> Resources –> Add Resource –> Add Existing File, and select the image you’d like to use. The image must be square, with 80 pixels on each side.
-
-Then override the PluginLogo Property to return your image:
-
-```C#
-/// <summary>
-/// Gets the logo to display in the tools list
-/// </summary>
-public override Image PluginLogo
-{
-     get { return Resources.MyLogo; }
-}
-```
-
-## Final Complete Class
-The final code for our sample tool is the following:
-
-```C#
-public partial class SampleTool : XrmToolBox.PluginBase
-{
-    private void ProcessWhoAmI()
-    {
-        WorkAsync("Retrieving your user id...",
-            (e) => // Work To Do Asynchronously
-            {
-                var request = new WhoAmIRequest();
-                var response = (WhoAmIResponse)Service.Execute(request);
-
-                e.Result = response.UserId;
-            },
-            e =>  // Cleanup when work has completed
-            {
-                MessageBox.Show(string.Format("You are {0}", (Guid)e.Result));
-            }
-        );
-    }
-
-    #region Events
-
-    private void BtnWhoAmI_Click(object sender, EventArgs e)
-    {
-        ExecuteMethod(ProcessWhoAmI);
-    }
-
-    private void BtnClose_Click(object sender, EventArgs e)
-    {
-        base.CloseTool();
-    }
-
-    #endregion Events
-}
-```
-
-## Use your tool
-Finally, compile the project and move the resulting assembly into the same folder as the XrmToolBox executable
