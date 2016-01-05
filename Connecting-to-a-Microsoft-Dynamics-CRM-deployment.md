@@ -8,7 +8,7 @@ XrmToolBox is able to connect to all Microsoft Dynamics CRM deployment types:
 
 It supports Microsoft Dynamics CRM versions 2011, 2013, 2015 and 2016
 
-Connect with XrmToolBox before version 1.2015.12.20
+[Connect with XrmToolBox before version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#create-a-connection)
 Connect with XrmToolBox after version 1.2015.12.20
 
 # Create a connection
