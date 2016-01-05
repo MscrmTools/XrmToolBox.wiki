@@ -8,8 +8,8 @@ XrmToolBox is able to connect to all Microsoft Dynamics CRM deployment types:
 
 It supports Microsoft Dynamics CRM versions 2011, 2013, 2015 and 2016
 
-[Connect with XrmToolBox before version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#Connect-with-XrmToolBox-before-version-120151220)  
-[Connect with XrmToolBox after version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#Connect-with-XrmToolBox-after-version-120151220)  
+[Connect with XrmToolBox before version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#connect-with-xrmtoolbox-before-version-120151220)  
+[Connect with XrmToolBox after version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#connect-with-xrmtoolbox-after-version-120151220)  
 
 # Connect with XrmToolBox before version 1.2015.12.20
 
@@ -46,6 +46,8 @@ Click on "OK"
 
 With this new version, the connection is established using a connection wizard. All you have to do is to paste the url displayed in your browser (when you navigate on your Microsoft Dynamics CRM organization) on the first page of the wizard.
 You can also specify if the wizard should use your current credentials or not, and what timeout you want for the connection.
+
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/NewConnectionWizard.png | width = 400px | align = center]]
 
 *Please note that the organization is always expected to be included in the url. For OnPremise deployment with only one organization, the organization name is still required (eg. http://localhost/orgname)*
 
