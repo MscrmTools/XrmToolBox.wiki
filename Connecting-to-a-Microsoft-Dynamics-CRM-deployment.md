@@ -8,10 +8,10 @@ XrmToolBox is able to connect to all Microsoft Dynamics CRM deployment types:
 
 It supports Microsoft Dynamics CRM versions 2011, 2013, 2015 and 2016
 
-[Connect with XrmToolBox before version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#create-a-connection)
-Connect with XrmToolBox after version 1.2015.12.20
+[Connect with XrmToolBox before version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#Connect-with-XrmToolBox-before-version-120151220)  
+[Connect with XrmToolBox after version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#Connect-with-XrmToolBox-after-version-120151220)  
 
-# Create a connection
+# Connect with XrmToolBox before version 1.2015.12.20
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Connectiondialog.png | width = 400px | align = center]]
 
@@ -41,3 +41,15 @@ Select the organization you want to connect to
 If you need extra timeout for long running process, update the timeout value in the format HH:mm:ss
 
 Click on "OK" 
+
+# Connect with XrmToolBox after version 1.2015.12.20
+
+With this new version, the connection is established using a connection wizard. All you have to do is to paste the url displayed in your browser (when you navigate on your Microsoft Dynamics CRM organization) on the first page of the wizard.
+You can also specify if the wizard should use your current credentials or not, and what timeout you want for the connection.
+
+*Please note that the organization is always expected to be included in the url. For OnPremise deployment with only one organization, the organization name is still required (eg. http://localhost/orgname)*
+
+Depending on the url you entered, some additional pages are displayed to gather additional information such as your credentials.
+
+When the connection is established, you are prompted to provide a name for this new connection. If you don't provide a name, the connection is still established and you can work with it on XrmToolBox but it won't be saved in the connection list.
+
