@@ -175,22 +175,31 @@ namespace MsCrmTools.SampleTool
 
 Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to the `Ìssues` page of the specified Github repository
 
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/GithubInterface.png | align = center]]
+
 **ICodePlexPlugin interface**
 
 Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to the `Ìssues`, `Discussions` and `rating` page of the specified CodePlex project
+
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/CodePlexInterface.png | align = center]]
 
 **IPayPalPlugin interface**
 
 Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to PayPal donation page (USD, GBP, EUR)
 
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/PayPalInterface.png | align = center]]
+
 **IHelpPlugin interface**
 
 Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to a web help page 
+
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/HelpInterface.png | align = center]]
 
 **IStatusBarMessager interface**
 
 Implements this interface to allow your plugin to send process progress information to XrmToolBox main application. This information can be displayed as text, progress bar or both in the XrmToolBox status bar
 
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/StatusInterface.png | align = center]]
 
 ## Use your tool
 Finally, compile the project and move the resulting assembly into the folder `Plugins` in the XrmToolBox folder
