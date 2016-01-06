@@ -25,7 +25,7 @@ Add the following references to the project:
 
 ## Update Project Properties
 
-Some of the project properties are used to display your tool in the tools list. Company and Assembly version are used.
+Some of the project properties are used to display your tool in the tools list. Company is used as the author of the tool in the Plugins list. Assembly Version is used to display this version number in the Plugins list.
 
 ## Project Content
 
@@ -179,7 +179,7 @@ namespace MsCrmTools.SampleTool
 
 ## Add extra features
 
-**IGithubPlugin interface**
+**IGitHubPlugin interface**
 
 Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to the `Issues` page of the specified GitHub repository.
 
