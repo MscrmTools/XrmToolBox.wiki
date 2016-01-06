@@ -8,10 +8,10 @@ In this page:
 # Develop your plugin for XrmToolBox v1.2015.7.6 and above
 
 ## Create a Project
-First, create a new Visual Studio project of type library
+First, create a new Visual Studio project of type library.
 
 ## Add References
-Add at least the following references to the project:
+Add the following references to the project:
 
 * McTools.Xrm.Connection
 * Microsoft.Crm.Sdk.Proxy
@@ -24,27 +24,28 @@ Add at least the following references to the project:
 * XrmToolBox.Extensibility
 
 ## Update Project Properties
+
 Some of the project properties are used to display your tool in the tools list. Company and Assembly version are used.
 
-## Project content
+## Project Content
 
 You can add one or multiple XrmToolBox plugins in one assembly. One plugin is made of two classes:
-* A "plugin" class that describes the plugin
-* A "plugin control" class that represents the user interface of the plugin
+* A "plugin" class that describes the plugin.
+* A "plugin control" class that represents the user interface of the plugin.
 
-### The plugin class
+### The Plugin Class
 
-The plugin class is a public class that implements interface IXrmToolBoxPlugin. With XrmToolBox.Extensibility namespace, you can use a base class PluginBase that implements this interface and avoid you to implements all of its methods.
+The plugin class is a public class that implements the interface IXrmToolBoxPlugin.  The XrmToolBox.Extensibility namespace provides a base class, PluginBase, that implements this interface for you.  Inheriting from this base class is the recommended approach since it allows you to focus on your plugin specific implementation, and not all the methods in the interface.
 
 The class has to be decorated with the attribute Export with the type IXrmToolBoxPlugin.
 All ExportMetadata arguments have to be filled with values described below:
-* BackgroundColor : The color used as background for the plugin in the XrmToolBox plugins list
-* PrimaryFonctColor : The color used for the text displayed in the XrmToolBox plugins list
-* SecondaryFontColor : The color used for the author of the plugins in the XrmToolBox plugins list (only used when displaying small plugins list)
-* SmallImageBase64 : A base64 encoded 32px/32px image used as the plugin logo in the XrmToolBox small plugins list
-* BigImageBase64 : A base64 encoded 80px/80px image used as the plugin logo in the XrmToolBox big plugins list
-* Name : The name of the plugin as displayed in XrmToolBox plugins list
-* Description : The description of the plugin as displayed in XrmToolBox plugins list
+* BackgroundColor : The color used as background for the plugin in the XrmToolBox plugins list.
+* PrimaryFonctColor : The color used for the text displayed in the XrmToolBox plugins list.
+* SecondaryFontColor : The color used for the author of the plugins in the XrmToolBox plugins list (only used when displaying small plugins list).
+* SmallImageBase64 : A base64 encoded 32px/32px image used as the plugin logo in the XrmToolBox small plugins list.
+* BigImageBase64 : A base64 encoded 80px/80px image used as the plugin logo in the XrmToolBox big plugins list.
+* Name : The name of the plugin as displayed in XrmToolBox plugins list.
+* Description : The description of the plugin as displayed in XrmToolBox plugins list.
 
 The only method to implement here is the method GetControl that returns a IXrmToolBoxPluginControl which is the UserControl to display the plugin user interface in the main application.
 
@@ -76,7 +77,13 @@ namespace MyFirstPlugin
 
 ### The plugin control class
 
-The plugin control is a class that inherits from UserControl class and implements interface IXrmToolBoxPluginControl. With XrmToolBox.Extensibility namespace, you can use a base class PluginControlBase that implements this interface and avoid you to implements all of its methods.
+The plugin control is a class that inherits from UserControl class and implements interface IXrmToolBoxPluginControl. The XrmToolBox.Extensibility namespace provides a base class, PluginControlBase, that implements this interface for you.  Inheriting from this base class is the recommended approach since it allows you to focus on your plugin specific implementation, and not all the methods in the interface.
+
+### Making Calls to CRM
+
+The PluginControlBase provides a `Service` property that returns the IOrganizationService for the plugin that has been selected by the user in the XrmToolBox.  If the user hasn't selected anything, it will be null.  Also, All calls to CRM should be asynchronous so the XrmToolBox interface doesn't lock. Therefore, it is very important to note that any time you need to make a call to CRM (accessing the PluginControlBase `Service` property), your call hierarchy should always go through the `ExecuteMethod`, which will prompt the user for a connection to CRM if they haven't already selected one, and `WorkAsync` method, which uses the BackgroundWorkerProcess in order to allow notifications to the user of progress and preventing the UI thread from getting locked!
+
+### Plugin Stub
 
 ```C#
 using System;
@@ -88,8 +95,8 @@ namespace MyFirstPlugin
 {
     public partial class PluginControl : PluginControlBase
     {
-		// Your code here
-	}
+        // Your code here
+    }
 }
 ```
 
@@ -148,19 +155,20 @@ namespace MsCrmTools.SampleTool
 
         private void BtnCloseClick(object sender, EventArgs e)
         {
-            CloseTool();
+            CloseTool(); // PluginBaseControl method that notifies the XrmToolBox that the user wants to close the plugin
+            // Override the ClosingPlugin method to allow for any plugin specific closing logic to be performed (saving configs, canceling close, etc...)
         }
 
         private void BtnWhoAmIClick(object sender, EventArgs e)
         {
-            ExecuteMethod(ProcessWhoAmI);
+            ExecuteMethod(ProcessWhoAmI); // ExecuteMethod ensures that the user has connected to CRM, before calling the call back method
         }
 
         #endregion Base tool implementation
 
         private void btnCancel_Click(object sender, EventArgs e)
         {
-            CancelWorker();
+            CancelWorker(); // PluginBaseControl method that calls the Background Workers CancelAsync method.
 
             MessageBox.Show("Cancelled");
         }
@@ -173,31 +181,31 @@ namespace MsCrmTools.SampleTool
 
 **IGithubPlugin interface**
 
-Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to the `Ìssues` page of the specified Github repository
+Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to the `Issues` page of the specified GitHub repository.
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/GithubInterface.png | align = center]]
 
 **ICodePlexPlugin interface**
 
-Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to the `Ìssues`, `Discussions` and `rating` page of the specified CodePlex project
+Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to the `Issues`, `Discussions` and `Rating` page of the specified CodePlex project.
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/CodePlexInterface.png | align = center]]
 
 **IPayPalPlugin interface**
 
-Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to PayPal donation page (USD, GBP, EUR)
+Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to PayPal donation page (USD, GBP, EUR).
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/PayPalInterface.png | align = center]]
 
 **IHelpPlugin interface**
 
-Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to a web help page 
+Implements this interface to add a menu in XrmToolBox when your plugin is opened and visible. This menu allows to redirect the user to a web help page.
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/HelpInterface.png | align = center]]
 
 **IStatusBarMessager interface**
 
-Implements this interface to allow your plugin to send process progress information to XrmToolBox main application. This information can be displayed as text, progress bar or both in the XrmToolBox status bar
+Implements this interface to allow your plugin to send process progress information to XrmToolBox main application. This information can be displayed as text, progress bar or both in the XrmToolBox status bar.
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/StatusInterface.png | align = center]]
 
@@ -281,7 +289,7 @@ namespace XrmToolBox
 }
 ```
 ## Implement the Interface on the User Control
-You may choose to “roll your own”, but the simplest way to get started is to use the [XrmToolBox.PluginBase](https://github.com/MscrmTools/XrmToolBox/blob/master/XrmToolBox/PluginBase.cs). It fully implements the interface, and allows you to focus completely on your plug-in logic.
+You may choose to "roll your own", but the simplest way to get started is to use the [XrmToolBox.PluginBase](https://github.com/MscrmTools/XrmToolBox/blob/master/XrmToolBox/PluginBase.cs). It fully implements the interface, and allows you to focus completely on your plug-in logic.
 
 ## Optional – Add a Logo
 By default the [PluginBase](https://github.com/MscrmTools/XrmToolBox/blob/master/XrmToolBox/PluginBase.cs) will return null for the plug-in logo, which results in no logo being displayed.  To add your own logo, first add an image to your project resources:
