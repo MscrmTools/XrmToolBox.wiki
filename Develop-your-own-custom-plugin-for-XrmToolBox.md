@@ -122,17 +122,10 @@ namespace MsCrmTools.SampleTool
                 Message = "Retrieving your user id...",
                 Work = (w, e) =>
                 {
-                    while (e.Cancel == false)
-                    {
-                        if (w.CancellationPending)
-                        {
-                            e.Cancel = true;
-                        }
-                        var request = new WhoAmIRequest();
-                        var response = (WhoAmIResponse)Service.Execute(request);
+                    var request = new WhoAmIRequest();
+                    var response = (WhoAmIResponse)Service.Execute(request);
 
-                        e.Result = response.UserId;
-                    }
+                    e.Result = response.UserId;
                 },
                 ProgressChanged = e =>
                 {
@@ -141,10 +134,7 @@ namespace MsCrmTools.SampleTool
                 },
                 PostWorkCallBack = e =>
                 {
-                    if (!e.Cancelled)
-                    {
-                        MessageBox.Show(string.Format("You are {0}", (Guid)e.Result));
-                    }
+                    MessageBox.Show(string.Format("You are {0}", (Guid)e.Result));
                 },
                 AsyncArgument = null,
                 IsCancelable = true,
