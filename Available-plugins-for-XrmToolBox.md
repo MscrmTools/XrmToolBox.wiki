@@ -42,7 +42,7 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
  * Version Verification Tool - Tool to compare solution components versions over multiple environments
 
 ## Andy Popkin
-* Bulk Workflow Tool ([download](http://bit.ly/bulkwf2015))
+* Bulk Workflow Tool ([download](https://t.co/GJgAk5yx84)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
 
 ## Daryl LaBar
 * All tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
