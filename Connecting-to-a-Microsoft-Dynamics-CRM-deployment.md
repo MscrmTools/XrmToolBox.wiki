@@ -5,6 +5,7 @@ XrmToolBox is able to connect to all Microsoft Dynamics CRM deployment types:
 * OnPremise with Claims based authentication
 * OnPremise with Internet Facing Deployment
 * Online
+* (with or without OAuth and multi factor, since March 2016 release)
 
 It supports Microsoft Dynamics CRM versions 2011, 2013, 2015 and 2016
 
@@ -26,6 +27,25 @@ When the connection is established, you are prompted to provide a name for this 
 
 _**Known issue**_  
 When you CRM Online organization uses a different unique name that the one used in the url to access it, it seems that XRM.Tooling assemblies are not able to use organization url name to match with organizations found from discovery service if the organization is running CRM 2015. If you are in this very same situation, then your should use _https://unique_org_name.crm.dynamics.com_ as the connection url (the unique organization name can be found on the developer page, in SETTINGS > customizations in Microsoft Dynamics CRM web application).
+
+in March 2016 version, this issue is fixed by adding a discovery method that will search for the organization you have access to, and find the organization with the organization name included in the Url.
+
+## New feature in March 2016 version : Use connection string
+
+With March 2016 version, connection wizard has been updated so that you can provide a connection string instead of following the current wizard steps. In the first page of the wizard, you can click on the link on the bottom to go to a special wizard step that ask a connection string. This connection string has to be formatted following this [MSDN article](https://msdn.microsoft.com/en-us/library/mt608573.aspx)
+
+This new feature is also accessible after having tried the normal wizard steps and the connection did not succeed.
+
+With this new feature, you can connect to deployments that require Oauth and/or multi factor authentication. I'm not providing AppId and RedirectUri for OAuth. You can instead register a native application yourself in your Azure AD and use the generated AppId and specified RedirectUri. 
+
+Please also note that when using connection string, no custom logic is applied to connect to your deployment. Only Microsoft assemblies are working to establish the connection meaning that if the connection fails, the main reasons are:
+* The connection string is not well formatted, or with incorrect values
+* The connection assemblies from Microsoft have an internal bug, that I cannot fix myself
+
+_**Known issues**_  
+
+When using a connection string for connecting to CRM Online with multi factor authentication, username and password must not be included in the connection string. If so, the connection fails directly. If not, you are prompted to provide your credentials, then the multi factor authentication is displayed.
+
 
 # Connect with XrmToolBox before version 1.2015.12.20
 
