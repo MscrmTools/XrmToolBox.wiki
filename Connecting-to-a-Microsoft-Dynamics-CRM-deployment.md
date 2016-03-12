@@ -34,6 +34,10 @@ in March 2016 version, this issue is fixed by adding a discovery method that wil
 
 With March 2016 version, connection wizard has been updated so that you can provide a connection string instead of following the current wizard steps. In the first page of the wizard, you can click on the link on the bottom to go to a special wizard step that ask a connection string. This connection string has to be formatted following this [MSDN article](https://msdn.microsoft.com/en-us/library/mt608573.aspx)
 
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/ConnectionWizardFirstPage032016.png | width = 400px | align = center]]
+
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/ConnectionWizardConnectionStringPage032016.png | width = 400px | align = center]]
+
 This new feature is also accessible after having tried the normal wizard steps and the connection did not succeed.
 
 With this new feature, you can connect to deployments that require Oauth and/or multi factor authentication. I'm not providing AppId and RedirectUri for OAuth. You can instead register a native application yourself in your Azure AD and use the generated AppId and specified RedirectUri. 
