@@ -40,7 +40,7 @@ With March 2016 version, connection wizard has been updated so that you can prov
 
 This new feature is also accessible after having tried the normal wizard steps and the connection did not succeed.
 
-With this new feature, you can connect to deployments that require Oauth and/or multi factor authentication. I'm not providing AppId and RedirectUri for OAuth. You can instead register a native application yourself in your Azure AD and use the generated AppId and specified RedirectUri. 
+With this new feature, you can connect to deployments that require Oauth and/or multi factor authentication. I'm not providing AppId and RedirectUri for OAuth. You can instead register a native application yourself in your Azure AD and use the generated AppId and specified RedirectUri. You can use [this documentation](https://msdn.microsoft.com/en-us/library/mt622431.aspx) to understand how to register an app in Azure AD
 
 Please also note that when using connection string, no custom logic is applied to connect to your deployment. Only Microsoft assemblies are working to establish the connection meaning that if the connection fails, the main reasons are:
 * The connection string is not well formatted, or with incorrect values
