@@ -23,4 +23,4 @@ Click [here](Available-plugins-for-XrmToolBox) to access plugins list
 
 * [Develop your own custom plugin for XrmToolBox!](Develop-your-own-custom-plugin-for-XrmToolBox)
 * [Migrate your plugin to be compatible with July release](Migrate-your-plugin-to-be-compatible-with-July-release)
-
+* [Distribute your plugins through XrmToolBox and Nuget](Distribute-your-plugins-through-XrmToolBox-and-Nuget)
