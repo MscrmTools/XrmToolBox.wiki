@@ -1,4 +1,4 @@
-_Note: This feature is not yet available but planned for April or May release_
+_Note: This feature is not yet available but planned for April or May release. Please fork XrmToolBox "DEV" branch if you want to test this feature_
 
 With latest version of XrmToolBox, you can now discover plugins not distributed by MscrmTools, such as the ones by Cinteros or Daryl Labar. You can also install them automatically.
 
