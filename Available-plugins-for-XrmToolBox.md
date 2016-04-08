@@ -78,3 +78,6 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 
 ## Trou Macacq 
 * Plugin Registration ([download](https://github.com/in-team/PluginRegistration/releases/)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
+
+## Nizar JLASSI
+* ODATA Generator Plugin ([download](https://odatageneratorplugin.codeplex.com/))
