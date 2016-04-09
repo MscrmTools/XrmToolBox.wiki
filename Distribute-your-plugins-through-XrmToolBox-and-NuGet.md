@@ -16,7 +16,7 @@ Four rules to respect to be sure XrmToolBox can use your package:
 # Publish your package to NuGet
 There may be a small delay between when your packaged is published to NuGet, and when they list it on their feed.  If it doesn't show up right away, please wait. 
 
-# Example NuSpec file
+# Sample NuSpec file
 ```
 <package >
   <metadata>
