@@ -18,7 +18,7 @@ There may be a small delay between when your packaged is published to NuGet, and
 
 # Sample NuSpec file
 ```
-<package >
+<package>
   <metadata>
     <id>Contoso.Xrm.SweetestPlugin</id>
     <version>1.2016.4.123</version>
