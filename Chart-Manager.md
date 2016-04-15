@@ -18,8 +18,10 @@ When a chart is selected, you can edit it directly. The screen below display edi
 
 ##Export Charts
 Chart(s) checked in charts list are exported in the folder of your choice. The exported XML files are the same that Microsoft Dynamics CRM procudes when using standard export feature.
+Personal charts are exported with "_personal" suffix in their name. Please do not remove this suffix unless you want to import this chart as a personal chart later.
 
 ##Import Charts
 When clicking on this menu, you can choose to import one file or import all XML files contained in a folder. If a chart already exists in the connected organization, a confirmation dialog appears. Only existing charts are displayed in this list. Untick files that need to be created as new charts. Keep them ticked so that existing charts are updated.
+File ending with "_personal" are created/updated as personal charts
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/ChartManager-OverwriteCharts.png]]
