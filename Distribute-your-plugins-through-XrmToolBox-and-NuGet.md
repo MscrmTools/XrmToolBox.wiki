@@ -9,12 +9,13 @@ This page explains how developer should create NuGet package for their plugins s
 # Create a NuGet package
 Creating a NuGet package is quite easy and, as I do, you can use [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer) to create your package in a graphical way. You obviously need to create an account on [NuGet](http://www.nuget.org) so you can obtain an account key to use with NuGet Package Explorer.
 
-Five rules to respect to be sure XrmToolBox can use your package:
+Six rules to respect to be sure XrmToolBox can use your package:
 * Fill "Title", "Version", "Authors" and "Description" property in your package to be sure XrmToolBox displays your plugin correctly
 * Fill "Tag" property as XrmToolBox expects it. Tag has to start with "XrmToolBox" but must not be equal to "XrmToolBox" so you need to add more information in the Tag. Good example is "XrmToolBox Plugin Solution transfer" 
 * Fill "Version" property with the version of your files in the package. Be careful! all your files should be versionned accordingly to your package. If you keep assembly version to 1.0.0.0, XrmToolBox won't be able to detect that an update is available for your plugin
 * Your package must contain only your files or files that are not already included in XrmToolBox. That means no CRM SDK assembly should be included in your package. But if you are using open source assemblies not already included in XrmToolBox, you should add them as files, not as NuGet package dependencies.
 * All your files must be added under a folder named "Plugins" (see XML sample below)
+* Your package must be dependent to [XrmToolBox development package](https://www.nuget.org/packages/XrmToolBoxPackage/)
 
 # Publish your package to NuGet
 There may be a small delay between when your packaged is published to NuGet, and when they list it on their feed.  If it doesn't show up right away, please wait. 
