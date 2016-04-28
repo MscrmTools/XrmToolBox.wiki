@@ -7,7 +7,7 @@ With latest version of XrmToolBox, you can now discover plugins not distributed 
 This page explains how developer should create NuGet package for their plugins so that they could be discovered by XrmToolBox.
 
 # Create a NuGet package
-Creating a NuGet package is quite easy and, as I do, you can use [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer) to create your package in a graphical way. You obviously need to create an account on [NuGet](http://www.nuget.org) so you can obtain an account key to use with NuGet Package Explorer.
+Creating a NuGet package is quite easy and, as I do, you can use [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer) to create your package in a graphical way ([or create a bat file](https://github.com/MscrmTools/XrmToolBox/wiki/Building-NuGet-Package-Without-NuGet-Package-Explorer)). You obviously need to create an account on [NuGet](http://www.nuget.org) so you can obtain an account key to use with NuGet Package Explorer.
 
 Six rules to respect to be sure XrmToolBox can use your package:
 * Fill "Title", "Version", "Authors" and "Description" property in your package to be sure XrmToolBox displays your plugin correctly
