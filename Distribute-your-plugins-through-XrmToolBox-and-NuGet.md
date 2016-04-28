@@ -15,7 +15,7 @@ Six rules to respect to be sure XrmToolBox can use your package:
 * Fill "Version" property with the version of your files in the package. Be careful! all your files should be versionned accordingly to your package. If you keep assembly version to 1.0.0.0, XrmToolBox won't be able to detect that an update is available for your plugin
 * Your package must contain only your files or files that are not already included in XrmToolBox. That means no CRM SDK assembly should be included in your package. But if you are using open source assemblies not already included in XrmToolBox, you should add them as files, not as NuGet package dependencies.
 * All your files must be added under a folder named "Plugins" (see XML sample below)
-* Your package must be dependent to [XrmToolBox development package](https://www.nuget.org/packages/XrmToolBoxPackage/)
+* Your package must be dependent to "XrmToolBox" and the version of XrmToolBox your plugin was developed for. This will help XrmToolBox to know if your plugin is compatible with its current version, when a breaking change is introduced.
 
 # Publish your package to NuGet
 There may be a small delay between when your packaged is published to NuGet, and when they list it on their feed.  If it doesn't show up right away, please wait. 
