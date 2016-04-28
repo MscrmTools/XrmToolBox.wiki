@@ -2,6 +2,8 @@ _Note: This feature is not yet available but planned for April or May release. P
 
 With latest version of XrmToolBox, you can now discover plugins not distributed by MscrmTools, such as the ones by Jonas Rapp or Daryl LaBar. You can also install them automatically.
 
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/PluginStore.png | align = center]]
+
 This page explains how developer should create NuGet package for their plugins so that they could be discovered by XrmToolBox.
 
 # Create a NuGet package
