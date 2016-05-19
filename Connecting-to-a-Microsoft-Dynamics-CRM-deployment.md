@@ -25,10 +25,18 @@ Depending on the url you entered, some additional pages are displayed to gather 
 
 When the connection is established, you are prompted to provide a name for this new connection. If you don't provide a name, the connection is still established and you can work with it on XrmToolBox but it won't be saved in the connection list.
 
-_**Known issue**_  
+_**Known issues**_ 
+
+**CRM Online organization url name** 
+
 When you CRM Online organization uses a different unique name that the one used in the url to access it, it seems that XRM.Tooling assemblies are not able to use organization url name to match with organizations found from discovery service if the organization is running CRM 2015. If you are in this very same situation, then your should use _https://unique_org_name.crm.dynamics.com_ as the connection url (the unique organization name can be found on the developer page, in SETTINGS > customizations in Microsoft Dynamics CRM web application).
 
 in March 2016 version, this issue is fixed by adding a discovery method that will search for the organization you have access to, and find the organization with the organization name included in the Url.
+
+**IFD connection**
+
+When connecting to IFD deployment, you may have to format the Username with the following format "Domain\Username" to make the connection succeed.
+
 
 ## New feature in March 2016 version : Use connection string
 
