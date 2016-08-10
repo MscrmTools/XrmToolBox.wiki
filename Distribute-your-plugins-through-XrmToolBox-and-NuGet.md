@@ -33,6 +33,13 @@ There may be a small delay between when your packaged is published to NuGet, and
     <iconUrl>http://contoso.com/sweetest.ico</iconUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <description>Really sweet plugin that does awesome things</description>
+    <summary>Really sweet plugin that does awesome things</summary>
+    <releaseNotes>
+       With this your life will be a whole lot sweeter.
+
+       1.2016.4.123: New life-enhancer functionality.
+       1.2016.3.112: New fantastic button.
+    </releaseNotes>
     <copyright>Copyright 2016 Contoso Enterprises</copyright>
     <tags>XrmToolBox Plugins SweetestPlugin</tags>
     <dependencies>
