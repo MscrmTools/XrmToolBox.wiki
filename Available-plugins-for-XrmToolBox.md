@@ -50,6 +50,9 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
  * Attribute Manager - Allows the ability to rename fields, and change their types.  ([Homepage](https://github.com/daryllabar/DLaB.Xrm.XrmToolBoxTools)) ([Download](https://github.com/daryllabar/DLaB.Xrm.XrmToolBoxTools/releases))
  * Local to Global Option Set Converter - Automates the task of converting a Local Option Set (an option set that is defined by and specific to a single entity. e.g. a CRM 4.0 Picklist), into a Global Option Set.  ([Homepage](https://xrmoptionsetconverter.codeplex.com/)) ([Download](https://xrmoptionsetconverter.codeplex.com/downloads/get/1422806))
 
+## Florian Krönert
+* [Clone Field Definition Plugin](https://github.com/DigitalFlow/XrmToolBox.CloneFieldDefinitions) - Plugin for Cloning Field Definitions from one entity to another
+
 ## Jonas Rapp, [Cinteros AB](http://cinteros.se)
 * FetchXML Builder ([Homepage](http://fxb.xrmtoolbox.com)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
  * Create advanced FetchXML queries
