@@ -11,7 +11,7 @@ It supports Microsoft Dynamics CRM versions 2011, 2013, 2015 and 2016
 
 [Connect with XrmToolBox before version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#connect-with-xrmtoolbox-before-version-120151220)  
 [Connect with XrmToolBox after version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#connect-with-xrmtoolbox-after-version-120151220)  
-[Known Issues](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#Known-Issues
+[Known Issues](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#known-issues
 )  
 
 # Connect with XrmToolBox after version 1.2015.12.20
