@@ -99,3 +99,11 @@ This part lists issues that can be encountered when trying to connect to a CRM o
 ## ERROR REQUESTING ORGS FROM THE DISCOVERY SERVER
 
 This error message happens if one of your organization is corrupted. One example is an organization that has not been removed from Deployment Manager but has its database removed from SQL Server.
+
+## Metadata contains a reference that cannot be resolved
+
+This error indicates that the url provided is not reachable from the computer where XrmToolBox is executing. Possible causes:
+* Your computer is not connected to Internet
+* Your network proxy/firewall does not let you connect to Internet
+* The url provided to connect is wrong
+* The CRM OnPremise deployment is not configured correctly
