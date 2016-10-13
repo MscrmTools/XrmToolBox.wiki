@@ -11,6 +11,8 @@ It supports Microsoft Dynamics CRM versions 2011, 2013, 2015 and 2016
 
 [Connect with XrmToolBox before version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#connect-with-xrmtoolbox-before-version-120151220)  
 [Connect with XrmToolBox after version 1.2015.12.20](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#connect-with-xrmtoolbox-after-version-120151220)  
+[Known Issues](Connecting-to-a-Microsoft-Dynamics-CRM-deployment#Known-Issues
+)  
 
 # Connect with XrmToolBox after version 1.2015.12.20
 
@@ -89,3 +91,11 @@ Select the organization you want to connect to
 If you need extra timeout for long running process, update the timeout value in the format HH:mm:ss
 
 Click on "OK" 
+
+#Known Issues
+
+This part lists issues that can be encountered when trying to connect to a CRM organization. 
+
+## ERROR REQUESTING ORGS FROM THE DISCOVERY SERVER
+
+This error message happens if one of your organization is corrupted. One example is an organization that has not been removed from Deployment Manager but has its database removed from SQL Server.
