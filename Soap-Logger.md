@@ -9,4 +9,5 @@ Step 3. Enter Action name in Request Name, Entity logical name and Record Guid.
 
 
 Step 4. Click on Execute to get the result.
+
 Step 5. Click on Convert to convert output data in 'String output' format to use in JavaScript. 
