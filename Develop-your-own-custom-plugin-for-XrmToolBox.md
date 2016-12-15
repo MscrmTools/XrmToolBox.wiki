@@ -5,6 +5,9 @@ In this page:
 * [Develop your plugin for XrmToolBox before v1.2015.7.6](Develop-your-own-custom-plugin-for-XrmToolBox#Develop-your-plugin-for-XrmToolBox-before-v1201576)
 * [Common logic](Develop-your-own-custom-plugin-for-XrmToolBox#Common-logic)
 
+Related:
+* [Debug your plugins during development](Debug-your-plugins-during-development)
+
 # Develop your plugin for XrmToolBox v1.2015.7.6 and above
 
 ## Create a Project
