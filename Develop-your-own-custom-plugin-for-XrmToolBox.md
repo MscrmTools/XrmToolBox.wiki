@@ -17,7 +17,7 @@ Open the NuGet Manager for the solution, search for ``XrmToolBoxPackage``, and i
 ![Add XrmToolBoxPackage](https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/Develop/NugetXTB.png)
 
 XrmToolBox Package and dependencies such as MS CRM SDK should now have been added.
-Update the packages to latest version, *except* ``Microsoft.IdentityModel.Clients.ActiveDirectory´´, which has to be version 2.28 or earlier.
+Update the packages to latest version, *except* ``Microsoft.IdentityModel.Clients.ActiveDirectory``, which has to be version 2.28 or earlier.
 
 ![Update NuGet packages](https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/Develop/NugetUpdate.png)
 
