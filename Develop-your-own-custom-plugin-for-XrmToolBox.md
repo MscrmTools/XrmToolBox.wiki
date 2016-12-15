@@ -5,23 +5,25 @@ In this page:
 * [Develop your plugin for XrmToolBox before v1.2015.7.6](Develop-your-own-custom-plugin-for-XrmToolBox#Develop-your-plugin-for-XrmToolBox-before-v1201576)
 * [Common logic](Develop-your-own-custom-plugin-for-XrmToolBox#Common-logic)
 
+Related:
+* [Debug your plugins during development](Debug-your-plugins-during-development)
+
 # Develop your plugin for XrmToolBox v1.2015.7.6 and above
 
 ## Create a Project
-First, create a new Visual Studio project of type library.
+First, create a new Visual Studio project of type Class Library.
+![Create Project](https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/Develop/CreateProject.png)
 
-## Add References
-Add the following references to the project:
+## Add NuGet References
+Open the NuGet Manager for the solution, search for ``XrmToolBoxPackage``, and install the latest version.
 
-* McTools.Xrm.Connection
-* Microsoft.Crm.Sdk.Proxy
-* Microsoft.Xrm.Sdk
-* System.ComponentModel.Composition
-* System.Runtime.Serialization
-* System.ServiceModel
-* System.Windows.Forms
-* XrmToolBox (this tool executable)
-* XrmToolBox.Extensibility
+![Add XrmToolBoxPackage](https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/Develop/NugetXTB.png)
+
+XrmToolBox Package and dependencies such as MS CRM SDK should now have been added.
+Update the packages to latest version, *except* ``Microsoft.IdentityModel.Clients.ActiveDirectory``, which has to be version 2.28 or earlier.
+
+![Update NuGet packages](https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/Develop/NugetUpdate.png)
+
 
 ## Update Project Properties
 
