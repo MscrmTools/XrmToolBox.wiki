@@ -43,6 +43,11 @@ Right-click the project, select *Add - Existing item...*
 
 Browse to the ``packages`` folder under your solution, and latest version folder for the XrmToolBox package.
 
+To make sure the configuration file is available run-time, go to properties for the file and set Copy to output directory = Copy always.
+
+![XrmToolBox.exe.config properties](https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/Debug/ConfigFileProperties.png)
+
+
 ## Update configuration file
 
 Some dependencies might not be specified in the sample configuration file.
