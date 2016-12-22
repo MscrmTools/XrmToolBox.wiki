@@ -24,13 +24,14 @@ Keynumbers represent the first x numbers that represent the Main entity record.
 Exemple below show that the first two rows of my csv file are my dual key for my contact record:
 ![](https://s29.postimg.org/orjarx447/screenshot_Tool.png)
 ## Instruction to export access team to a csv file.
-1. Open XrmToolBox ([Download](https://github.com/MscrmTools/XrmToolBox)).
-2. Connect to an organization.
-3. Open Access Team Integration tool from the list displayed.
-4. Select the export tab if it is not already. 
-5. Choose the access team template that you want to export related data.(users)
-6. Choose a separator.
-7. Select the attributes that represent the primary key for every record that has access team members.(**Exemple:** for contact, emailaddress1 & fullname could represent a dual key that makes the contact record unique.)
+
+1.Open XrmToolBox ([Download](https://github.com/MscrmTools/XrmToolBox)).
+2.Connect to an organization.
+3.Open Access Team Integration tool from the list displayed.
+4.Select the export tab if it is not already. 
+5.Choose the access team template that you want to export related data.(users)
+6.Choose a separator.
+7.Select the attributes that represent the primary key for every record that has access team members.(**Exemple:** for contact, emailaddress1 & fullname could represent a dual key that makes the contact record unique.)
 8.Once everything is set, click on "Export Access Team".
 9.Once the export is completed, the tool will prompt you where to save the csv file with a save dialog window.
 10.You can import access team to your DEV,QA or PROD CRM instances with the generated file using my tool.
