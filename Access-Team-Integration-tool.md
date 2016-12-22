@@ -30,7 +30,12 @@ Exemple below show that the first two rows of my csv file are my dual key for my
 4. Select the export tab if it is not already. 
 5. Choose the access team template that you want to export related data.(users)
 6. Choose a separator.
-7. Check the attributes that represent the primary key for every record that has access team members.
+7. Select the attributes that represent the primary key for every record that has access team members.(**Exemple:** for contact, emailaddress1 & fullname could represent a dual key that makes the contact record unique.)
+8.Once everything is set, click on "Export Access Team".
+9.Once the export is completed, the tool will prompt you where to save the csv file with a save dialog window.
+10.you can import access team to your DEV,QA or PROD CRM instances with the generated file using my tool.
+
+**NOTE :** before importing the file, be sure the contacts already exist otherwise it won't work.( Exemple : import contacts before importing contact access team)
 
 ## Instruction to import access team from a csv file.
 1. Open XrmToolBox ([Download](https://github.com/MscrmTools/XrmToolBox)).
@@ -43,6 +48,7 @@ Exemple below show that the first two rows of my csv file are my dual key for my
 8. Click on "select csv file" to choose your file that contains the data to import.
 9. Click on Import Access Team when everything is set.
 
+**NOTE :** before importing the file, be sure the contacts already exist otherwise it won't work.( Exemple : import contacts before importing contact access team)
 
 ## Log usage 
 As you might have noticed,there is log functionality.
