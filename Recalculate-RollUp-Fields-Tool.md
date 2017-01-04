@@ -12,7 +12,7 @@ You can set conditions to calculate the field with fetchXML with the "filter" el
 6. (Optional) Set the fetchxml condition to target specific records of the entity.
 7. Click "Calculate"
 
-**For Exemple:** I chose the account entity and  I want to refresh the open leads and the revenue only to my active accounts.(screenshot below)
+**For Exemple:** I chose the account entity and  I want to refresh the open deals and the revenue only for the active accounts.(screenshot below)
 
 ![](https://s28.postimg.org/jh4lkqiyl/recalculate_tool.png)
 
