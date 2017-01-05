@@ -1,4 +1,4 @@
-# Recalculate RollUp Fields Tool
+# Calculate RollUp Fields Tool
 ### What does this tool do exactly?
 this tool recalculate rollup fields of any records of entity  that you can customize. 
 You can set conditions to calculate the field with fetchXML with the "filter" element.
