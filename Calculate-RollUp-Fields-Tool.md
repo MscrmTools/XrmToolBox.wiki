@@ -5,7 +5,7 @@ You can set conditions to calculate the field with fetchXML with the "filter" el
 
 ### How do does It work?
 1. Open XrmToolBox
-2. Select "Recalculate RollUp Fields Tool" (if not available,download from plugin store)
+2. Select "Calculate RollUp Fields Tool" (if not available,download from plugin store)
 3. Connect to an organization
 4. Choose the entity that the rollup field is related with.
 5. Select the rollup field(s),can select more than one.
