@@ -56,6 +56,10 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 ## Florian Krönert
 * [Clone Field Definition Plugin](https://github.com/DigitalFlow/XrmToolBox.CloneFieldDefinitions) - Plugin for Cloning Field Definitions from one entity to another [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
 
+## François Desjardins-Nadeau
+* [Access Team Integration Tool](https://github.com/MscrmTools/XrmToolBox/wiki/Access-Team-Integration-tool) - Plugin for integrating access teams with csv file as intermediate 
+* [Calculate Rollup Field Tool](https://github.com/MscrmTools/XrmToolBox/wiki/Calculate-RollUp-Fields-Tool) - Plugin for calculating rollup field of records.FetchXML can be embedded as conditions to target specific record(s) for calculation.
+
 ## Jonas Rapp, [Cinteros AB](http://cinteros.se)
 * FetchXML Builder ([Homepage](http://fxb.xrmtoolbox.com)) [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/compatible-2015-07.png]]
  * Create advanced FetchXML queries
