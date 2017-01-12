@@ -33,7 +33,7 @@ Command line arguments used to specify the current working folder for XrmToolBox
 
 # Project configuration file
 
-As expected versions of some dependencies might be different between your own plugin and XrmToolBox itself, and to automatically enable connection logging, the sample ``XrmToolBox.exe.config`` file from hte XrmToolBox NuGet package should be added to the project.
+As expected versions of some dependencies might be different between your own plugin and XrmToolBox itself, and to automatically enable connection logging, the sample ``XrmToolBox.exe.config`` file from the XrmToolBox NuGet package should be added to the project.
 
 ## Add configuration file
 
