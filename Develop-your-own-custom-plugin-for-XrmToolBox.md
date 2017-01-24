@@ -204,6 +204,8 @@ Implements this interface to allow your plugin to send process progress informat
 ## Use your tool
 Finally, compile the project and move the resulting assembly into the folder `Plugins` in the XrmToolBox folder
 
+The `Plugins` folder is no longer in the same folder as the XrmToolBox.exe. It is created at `%AppData%\MscrmTools\XrmToolBox\Plugins` when you first run the XrmToolBox application.
+
 # Develop your plugin for XrmToolBox before v1.2015.7.6
 
 ## Create a Project
