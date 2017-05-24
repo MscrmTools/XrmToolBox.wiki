@@ -36,8 +36,7 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 * [View Layout Replicator](View-Layout-Replicator)
 * View Transfer Tool
 * Web Resources Manager
-
-*([Role Replicator](https://github.com/santoshCRM/RoleReplicator/blob/master/RoleReplicatorControl.dll)) 
+* [Role Replicator](https://github.com/santoshCRM/RoleReplicator/blob/master/RoleReplicatorControl.dll)
 # From other developers
 
 ## Alexey Shytikov, [Cinteros AB](http://cinteros.se)
