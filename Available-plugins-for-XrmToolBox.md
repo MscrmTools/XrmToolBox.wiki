@@ -91,3 +91,7 @@ All included tools [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolB
 
 ## Nizar JLASSI
 * ODATA Generator Plugin ([download](https://odatageneratorplugin.codeplex.com/))
+
+## [Clement O.](stuffandtacos.azurewebsites.net/author/clement/)
+* Delta Plugin Steps between two environments
+* [Delta Plugins : Local Assembly vs CRM](http://stuffandtacos.azurewebsites.net/2017/04/06/the-end-of-plugin-assembly-update-errors/)
