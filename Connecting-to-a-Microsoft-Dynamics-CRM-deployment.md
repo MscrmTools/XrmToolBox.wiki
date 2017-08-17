@@ -92,7 +92,7 @@ If you need extra timeout for long running process, update the timeout value in 
 
 Click on "OK" 
 
-#Known Issues
+# Known Issues
 
 This part lists issues that can be encountered when trying to connect to a CRM organization. 
 
