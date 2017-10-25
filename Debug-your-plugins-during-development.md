@@ -30,6 +30,12 @@ Command line arguments used to specify the current working folder for XrmToolBox
 ```
 /overridepath:.
 ```
+# Recommended Debug Configuration
+Argument | Description
+--- | ---
+/overridepath:. | This specifies that you wan't to use the build folder as the root folder for XrmToolBox and not the user's AppData.
+/connection:"[Connection Name]" | The organization that XrmToolBox should connect to when it starts.
+/plugin:"[Plugin Name]" | The name of the plugin you are developing. This is the value in _ExportMetaData_ attribute.
 
 # Project configuration file
 
@@ -56,24 +62,3 @@ Copy missing ``dependentAssembly`` blocks from the ``app.config`` file in the pr
 ![Add dependentAssemblies](https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/Debug/DependentAssemblies.png)
 
 In this case, ``Microsoft.Xrm.Tooling.Connector`` and ``NuGet.Core`` were needed.
-
-# Command line arguments
-
-## Plugin
-
-When developing and debugging your plugin, adding the ``/plugin:`` command line parameter helps a few clicks, as it opens the plugin immediately on startup of XrmToolBox.
-If your plugin name (as specified in the plugin description class) contains spaces, the whole argument should be contained in double quotation.
-Sample plugin argument:
-```
-/plugin:Iconator
-"/plugin:My XTB Plugin"
-```
-
-## Connection
-
-In the same way as automatically starting a plugin it is possible to connect to an organization by using the ``/connection:`` argument.
-Sample connection argument:
-```
-/conenction:MyDemoOrg
-"/connection:My New DemoOrg"
-```
