@@ -33,7 +33,7 @@ Command line arguments used to specify the current working folder for XrmToolBox
 # Recommended Debug Configuration
 Argument | Description
 --- | ---
-/overridepath:. | This specifies that you wan't to use the build folder as the root folder for XrmToolBox and not the user's AppData.
+/overridepath:. | This specifies that you want to use the build folder as the root folder for XrmToolBox and not the user's AppData.
 /connection:"[Connection Name]" | The organization that XrmToolBox should connect to when it starts.
 /plugin:"[Plugin Name]" | The name of the plugin you are developing. This is the value in _ExportMetaData_ attribute.
 
