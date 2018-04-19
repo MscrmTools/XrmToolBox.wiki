@@ -16,8 +16,10 @@ I need help to create documentation for this project. I'm looking for help in th
 * [Connecting to a Microsoft Dynamics CRM deployment](Connecting-to-a-Microsoft-Dynamics-CRM-deployment)
 * [Enable tracing in XrmToolBox](Enable-tracing-in-XrmToolBox)
 
+Latest documentation can be found [here](https://www.xrmtoolbox.com/documentation/for-users)
+
 ## Available plugins for XrmToolBox
-Click [here](Available-plugins-for-XrmToolBox) to access plugins list
+Click [here](https://www.xrmtoolbox.com/plugins) to access plugins list
 
 # Development
 
